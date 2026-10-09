@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2107161568442274072",
+    "created_at": "2026-10-06T00:12:12.000Z",
+    "display_text_range": [
+      12,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T01:12:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107262614346874954"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2013443781270355968",
+          "start": 0,
+          "username": "lilisihong"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107262614346874954",
+    "in_reply_to_user_id": "2013443781270355968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107161568442274072",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lilisihong 有小流量的棉条，很舒服，推进里面之后一点异物感也没有，也没卫生巾那么闷，用了棉条还能骑自行车，卫生巾的话肯定会位移的，量少也不会很干涩( ´▽` )"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2107161568442274072",
+        "created_at": "2026-10-06T00:12:12.000Z",
+        "display_text_range": [
+          12,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T01:12:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107262614346874954"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2013443781270355968",
+              "start": 0,
+              "username": "lilisihong"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107262614346874954",
+        "in_reply_to_user_id": "2013443781270355968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107161568442274072",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lilisihong 有小流量的棉条，很舒服，推进里面之后一点异物感也没有，也没卫生巾那么闷，用了棉条还能骑自行车，卫生巾的话肯定会位移的，量少也不会很干涩( ´▽` )"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2013443781270355968",
+        "conversation_id": "2107161568442274072",
+        "created_at": "2026-10-05T17:30:41.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T18:30:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107161568442274072"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lilisihong/sta…",
+              "end": 165,
+              "expanded_url": "https://twitter.com/lilisihong/status/2107153478015746226",
+              "start": 142,
+              "url": "https://t.co/pNCV19dNOX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107161568442274072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2875,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107153478015746226",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我身边已经一万个朋友推荐棉条了。\n搞得我好心动，真的有那么好用吗？\n但是我生理期又不太想入体……\n平时自慰入体一指都痛痛的，的润滑性唤起什么的。\n而且现在人老了很心酸，月经量都少了很多，也就一两天量多，后面量都是断断续续不稳定那种，我怕会干涩什么的……\n好的事已至此求个棉条推荐吧！ https://t.co/pNCV19dNOX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "^🐽^\n想在你身边 不管有没有明天\n🍀",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by your side",
+        "most_recent_tweet_id": "2107262614346874954",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1782621920",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 369,
+          "following_count": 153,
+          "like_count": 1578,
+          "listed_count": 0,
+          "media_count": 154,
+          "tweet_count": 1626
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-20T02:50:00.000Z",
+        "description": "善变的🐱",
+        "id": "2013443781270355968",
+        "is_identity_verified": false,
+        "location": "喵市",
+        "most_recent_tweet_id": "2107199576218423665",
+        "name": "莉莉丝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013443781270355968/1769500886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013444573985378304/GJc2O2-F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8503,
+          "following_count": 310,
+          "like_count": 11875,
+          "listed_count": 15,
+          "media_count": 351,
+          "tweet_count": 7178
+        },
+        "url": "",
+        "username": "lilisihong",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

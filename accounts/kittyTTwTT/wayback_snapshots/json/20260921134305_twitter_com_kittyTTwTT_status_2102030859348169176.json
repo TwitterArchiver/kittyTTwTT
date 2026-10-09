@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2101737730799702324",
+    "created_at": "2026-09-21T13:43:05.000Z",
+    "display_text_range": [
+      9,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-21T14:43:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102030859348169176"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2014474637124792320",
+          "start": 0,
+          "username": "Ste1laa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102030859348169176",
+    "in_reply_to_user_id": "2014474637124792320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101737730799702324",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ste1laa 西柚味的超好喝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2101737730799702324",
+        "created_at": "2026-09-21T13:43:05.000Z",
+        "display_text_range": [
+          9,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T14:43:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102030859348169176"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2014474637124792320",
+              "start": 0,
+              "username": "Ste1laa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102030859348169176",
+        "in_reply_to_user_id": "2014474637124792320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101737730799702324",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ste1laa 西柚味的超好喝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2014474637124792320",
+        "conversation_id": "2101737730799702324",
+        "created_at": "2026-09-20T18:18:18.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T19:18:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101737730799702324"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2101737730799702324",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1962,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "突然好想喝真果粒，小时候最喜欢喝这个了，喝这个的时候一直很开心，什么烦恼都忘掉了，现在感觉好烦啊，其实没什么意义，是我仁慈过头了，我很多事都不想再做了，一些人和事都离我远点吧，都其实挺没劲挺虚伪的，我不想再装了(^^)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Shady Side, Maryland, United States",
+              "geo": {
+                "coordinates": [
+                  -76.51218,
+                  38.84178
+                ],
+                "type": "Point"
+              },
+              "locality": "Shady Side",
+              "region": "Maryland",
+              "sub_region": "Anne Arundel County"
+            }
+          ]
+        },
+        "description": "^🐽^\n想在你身边 不管有没有明天\n🍀",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by your side",
+        "most_recent_tweet_id": "2102030859348169176",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1782621920",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 144,
+          "like_count": 1476,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 1535
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-22T23:06:03.000Z",
+        "description": "直男 | 低脂作品 | 互关可＋V | 会回关回赞 | 可以找我瓦 | tg为假 |",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/stella90897",
+                "end": 23,
+                "expanded_url": "https://ngl.link/stella90897",
+                "start": 0,
+                "url": "https://t.co/nlXJLvaoGS"
+              }
+            ]
+          }
+        },
+        "id": "2014474637124792320",
+        "is_identity_verified": false,
+        "location": "🚪6666   📬 NGL 👉",
+        "most_recent_tweet_id": "2102004309932281856",
+        "name": "stella",
+        "pinned_tweet_id": "2086138407114461527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2014474637124792320/1771375441",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014478186017652736/nqNPza5s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6069,
+          "following_count": 320,
+          "like_count": 13529,
+          "listed_count": 17,
+          "media_count": 278,
+          "tweet_count": 1614
+        },
+        "url": "https://t.co/nlXJLvaoGS",
+        "username": "Ste1laa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

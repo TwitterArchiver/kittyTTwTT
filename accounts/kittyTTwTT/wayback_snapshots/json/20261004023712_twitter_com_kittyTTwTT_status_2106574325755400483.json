@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2106568889635361189",
+    "created_at": "2026-10-04T02:37:12.000Z",
+    "display_text_range": [
+      14,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T03:37:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106574325755400483"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1491064050985291776",
+          "start": 0,
+          "username": "nora14525742"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106574325755400483",
+    "in_reply_to_user_id": "1491064050985291776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106568889635361189",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nora14525742 这里的人好多都特别mean🌚感觉是因为发展的没那两个直辖市好所以网上声量不大"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 502,
+        "media_key": "3_2106568880613466113",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwJPF_boAETpTE.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2106568889635361189",
+        "created_at": "2026-10-04T02:37:12.000Z",
+        "display_text_range": [
+          14,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T03:37:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106574325755400483"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1491064050985291776",
+              "start": 0,
+              "username": "nora14525742"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106574325755400483",
+        "in_reply_to_user_id": "1491064050985291776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106568889635361189",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nora14525742 这里的人好多都特别mean🌚感觉是因为发展的没那两个直辖市好所以网上声量不大"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106568880613466113"
+          ]
+        },
+        "author_id": "1491064050985291776",
+        "conversation_id": "2106568889635361189",
+        "created_at": "2026-10-04T02:15:36.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T03:15:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106568889635361189"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QBy7BVRzvs",
+              "end": 142,
+              "expanded_url": "https://x.com/nora14525742/status/2106568889635361189/photo/1",
+              "media_key": "3_2106568880613466113",
+              "start": 119,
+              "url": "https://t.co/QBy7BVRzvs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106568889635361189",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106568880613466113"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1423,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "狐夫大一来天津上学在xhs上发帖说想找家乡菜想吃薄皮的包子 问哪里有卖，被这个宝妈追着骂说“回家吧孩子世界不是围着你一个人转的” 我越看越生气 追着这女的骂了十多条😅为什么在天津找找南方菜就要被说（没有攻击全体宝妈的意思并列句全是在骂她 https://t.co/QBy7BVRzvs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Shady Side, Maryland, United States",
+              "geo": {
+                "coordinates": [
+                  -76.51218,
+                  38.84178
+                ],
+                "type": "Point"
+              },
+              "locality": "Shady Side",
+              "region": "Maryland",
+              "sub_region": "Anne Arundel County"
+            }
+          ]
+        },
+        "description": "^🐽^\n想在你身边 不管有没有明天\n🍀",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by your side",
+        "most_recent_tweet_id": "2106574325755400483",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1782621920",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109,
+          "following_count": 153,
+          "like_count": 1572,
+          "listed_count": 0,
+          "media_count": 150,
+          "tweet_count": 1617
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-08T15:00:06.000Z",
+        "description": "💌匿名信箱 基本都会回复 https://t.co/hNVKA7I0gW\n🥞防走丢小号 @iovoxi\n🪽本人只有推和墙内\n🩵广告自辨 ⚠️注意辨认谢谢你们(⁎⁍̴̛ᴗ⁍̴̛⁎)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 44,
+                "username": "iovoxi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/keirahridesu",
+                "end": 36,
+                "expanded_url": "https://ngl.link/keirahridesu",
+                "start": 13,
+                "url": "https://t.co/hNVKA7I0gW"
+              }
+            ]
+          }
+        },
+        "id": "1491064050985291776",
+        "is_identity_verified": false,
+        "location": "London, England",
+        "most_recent_tweet_id": "2106574004631048474",
+        "name": "小尾狐",
+        "pinned_tweet_id": "2095547237078352263",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1491064050985291776/1774727226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036466043896692736/X-2GDs8Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16971,
+          "following_count": 264,
+          "like_count": 3082,
+          "listed_count": 7,
+          "media_count": 237,
+          "tweet_count": 848
+        },
+        "url": "",
+        "username": "nora14525742",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
