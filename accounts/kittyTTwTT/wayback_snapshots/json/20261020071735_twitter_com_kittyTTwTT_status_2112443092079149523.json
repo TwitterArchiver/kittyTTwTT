@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112358514404491264"
+      ],
+      "media_source_tweet_id": [
+        "2112358521459319031"
+      ]
+    },
+    "author_id": "1791359327501955072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112443092079149523",
+    "created_at": "2026-10-20T07:17:35.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T08:17:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112443092079149523"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2065362383850328065",
+          "start": 3,
+          "username": "Amlia1117"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/m1DR7HYWoJ",
+          "end": 38,
+          "expanded_url": "https://x.com/Amlia1117/status/2112358521459319031/photo/1",
+          "media_key": "3_2112358514404491264",
+          "start": 15,
+          "url": "https://t.co/m1DR7HYWoJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112443092079149523",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2112358514404491264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112358521459319031",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Amlia1117: https://t.co/m1DR7HYWoJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1616,
+        "media_key": "3_2112358514404491264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCa4IlaAAAZbWG.jpg",
+        "width": 1256
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112358514404491264"
+          ],
+          "media_source_tweet_id": [
+            "2112358521459319031"
+          ]
+        },
+        "author_id": "1791359327501955072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112443092079149523",
+        "created_at": "2026-10-20T07:17:35.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:17:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112443092079149523"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2065362383850328065",
+              "start": 3,
+              "username": "Amlia1117"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/m1DR7HYWoJ",
+              "end": 38,
+              "expanded_url": "https://x.com/Amlia1117/status/2112358521459319031/photo/1",
+              "media_key": "3_2112358514404491264",
+              "start": 15,
+              "url": "https://t.co/m1DR7HYWoJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112443092079149523",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112358514404491264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112358521459319031",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Amlia1117: https://t.co/m1DR7HYWoJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112358514404491264"
+          ]
+        },
+        "author_id": "2065362383850328065",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112358521459319031",
+        "created_at": "2026-10-20T01:41:31.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T02:41:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112358521459319031"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/m1DR7HYWoJ",
+              "end": 23,
+              "expanded_url": "https://x.com/Amlia1117/status/2112358521459319031/photo/1",
+              "media_key": "3_2112358514404491264",
+              "start": 0,
+              "url": "https://t.co/m1DR7HYWoJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112358521459319031",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112358514404491264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2103,
+          "like_count": 65,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/m1DR7HYWoJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2112443092079149523",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 154,
+          "like_count": 1651,
+          "listed_count": 0,
+          "media_count": 162,
+          "tweet_count": 1713
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-12T09:16:27.000Z",
+        "description": "可以叫我阿米或者米米/1117♏/INFJ-A或ISFJ-A/只是一个喜欢发臭猫照片的小女孩/我只是一个巧克力，人吃了没事，狗吃了会死。口出善言积善德。不卡泡不聊s不看牛。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/amlia1117/gas",
+                "end": 23,
+                "expanded_url": "https://ngl.link/amlia1117/gas",
+                "start": 0,
+                "url": "https://t.co/bRhizhsFYD"
+              }
+            ]
+          }
+        },
+        "id": "2065362383850328065",
+        "is_identity_verified": false,
+        "location": "v我49.9吃麦当劳！",
+        "most_recent_tweet_id": "2112399614209048896",
+        "name": "Amlia🐰",
+        "pinned_tweet_id": "2109672498258391272",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065362383850328065/1792332144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111820146478321664/uDHlSJ9k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 339,
+          "following_count": 147,
+          "like_count": 11851,
+          "listed_count": 1,
+          "media_count": 727,
+          "tweet_count": 6705
+        },
+        "url": "https://t.co/bRhizhsFYD",
+        "username": "Amlia1117",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

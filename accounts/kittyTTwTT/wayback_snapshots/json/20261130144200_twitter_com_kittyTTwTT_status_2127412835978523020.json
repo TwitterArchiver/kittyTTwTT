@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2127382317954146401",
+    "created_at": "2026-11-30T14:42:00.000Z",
+    "display_text_range": [
+      14,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T15:42:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127412835978523020"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1738765918631763968",
+          "start": 0,
+          "username": "SzeKingChing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127412835978523020",
+    "in_reply_to_user_id": "1738765918631763968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127382317954146401",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SzeKingChing 我现在特别能理解你在崩溃什么……我们都不要再发擦边了……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1599,
+        "media_key": "3_2127382308638588929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX68DfagAEW5p6.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2127382317954146401",
+        "created_at": "2026-11-30T14:42:00.000Z",
+        "display_text_range": [
+          14,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:42:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127412835978523020"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1738765918631763968",
+              "start": 0,
+              "username": "SzeKingChing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127412835978523020",
+        "in_reply_to_user_id": "1738765918631763968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127382317954146401",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SzeKingChing 我现在特别能理解你在崩溃什么……我们都不要再发擦边了……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127382308638588929"
+          ]
+        },
+        "author_id": "1738765918631763968",
+        "conversation_id": "2127382317954146401",
+        "created_at": "2026-11-30T12:40:44.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:40:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127382317954146401"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KD6JSw7Gsg",
+              "end": 42,
+              "expanded_url": "https://x.com/SzeKingChing/status/2127382317954146401/photo/1",
+              "media_key": "3_2127382308638588929",
+              "start": 19,
+              "url": "https://t.co/KD6JSw7Gsg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127382317954146401",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127382308638588929"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 279,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "腿終於粗了點\n只是內褲裡這個輪廓（？ https://t.co/KD6JSw7Gsg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2127412835978523020",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125854279818940416/tIsonNpM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 401,
+          "following_count": 144,
+          "like_count": 1719,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 1818
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-24T03:38:00.000Z",
+        "description": "06-183-67-0.5｜ENFP-T｜♑️｜🏳️‍🌈 成分複雜\n單身 不戀愛",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/szekingching?i…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/szekingching?igsh=NjQ3YnpscDJlZW5h&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/QSbbRV8Adj"
+              }
+            ]
+          }
+        },
+        "id": "1738765918631763968",
+        "is_identity_verified": false,
+        "location": "Tokyo｜Zhengzhou",
+        "most_recent_tweet_id": "2127382317954146401",
+        "name": "KC Sze",
+        "pinned_tweet_id": "1915805387313631466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1738765918631763968/1703389278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000540608583307265/xm0HSM6V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 769,
+          "following_count": 737,
+          "like_count": 21450,
+          "listed_count": 1,
+          "media_count": 237,
+          "tweet_count": 920
+        },
+        "url": "https://t.co/QSbbRV8Adj",
+        "username": "SzeKingChing",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

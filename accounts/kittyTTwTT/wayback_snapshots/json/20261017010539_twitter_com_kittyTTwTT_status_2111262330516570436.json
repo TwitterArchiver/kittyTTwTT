@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2111235146573860987",
+    "created_at": "2026-10-17T01:05:39.000Z",
+    "display_text_range": [
+      14,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T02:05:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111262330516570436"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1889688197615046656",
+          "start": 0,
+          "username": "leleaizhuren"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111262330516570436",
+    "in_reply_to_user_id": "1889688197615046656",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111235146573860987",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@leleaizhuren 我笑的好难受，咋会有人说自己是神啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2111235146573860987",
+        "created_at": "2026-10-17T01:05:39.000Z",
+        "display_text_range": [
+          14,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T02:05:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111262330516570436"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1889688197615046656",
+              "start": 0,
+              "username": "leleaizhuren"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111262330516570436",
+        "in_reply_to_user_id": "1889688197615046656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111235146573860987",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@leleaizhuren 我笑的好难受，咋会有人说自己是神啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1889688197615046656",
+        "conversation_id": "2111235146573860987",
+        "created_at": "2026-10-16T23:17:38.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T00:17:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111235146573860987"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/limmuzi/status…",
+              "end": 165,
+              "expanded_url": "https://twitter.com/limmuzi/status/2111022246622032005",
+              "start": 142,
+              "url": "https://t.co/Wb9M8AH4t8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111235146573860987",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1608,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111022246622032005",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "嘿嘿我卡的是消费观和认知，很早之前没有主人的时候线下见过一个dom，相约去吃火锅而且是在重庆买单的也是我本身我就爱吃买个单无所谓，然后这位男士说192这么贵，我当时就无语🙄反问他这还贵对我来说很便宜了，然后聊天的时候就说自己是神呀要拯救我什么的，大白天做梦我说你要是神你还能坐这里? https://t.co/Wb9M8AH4t8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2111262330516570436",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 357,
+          "following_count": 154,
+          "like_count": 1634,
+          "listed_count": 0,
+          "media_count": 160,
+          "tweet_count": 1697
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-12T14:50:44.000Z",
+        "description": "🕹️ ｛记录关于生活化圈养｝｜🔖 男尊女卑｜碎碎🗑️念｜ 家奴｜日常🛒生活 ｜想发什么就发什么💻 侍奉｜物化🔖｜k9\n主人@wang_rui68203 \n大号@fph62382npp",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 61,
+                "username": "wang_rui68203"
+              },
+              {
+                "end": 91,
+                "start": 79,
+                "username": "fph62382npp"
+              }
+            ]
+          }
+        },
+        "id": "1889688197615046656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111259227490857381",
+        "name": "˗ 笨抖の来信 💭",
+        "pinned_tweet_id": "1983141445809946814",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1889688197615046656/1772635217",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098785431555014656/Yz52U28-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18455,
+          "following_count": 2,
+          "like_count": 999,
+          "listed_count": 50,
+          "media_count": 366,
+          "tweet_count": 1097
+        },
+        "url": "",
+        "username": "leleaizhuren",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

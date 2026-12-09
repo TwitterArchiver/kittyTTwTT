@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124976582540382208"
+      ],
+      "media_source_tweet_id": [
+        "2124976615461454201"
+      ]
+    },
+    "author_id": "1791359327501955072",
+    "conversation_id": "2125406442270368051",
+    "created_at": "2026-11-25T01:49:18.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T02:49:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125406442270368051"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1874171540440326144",
+          "start": 3,
+          "username": "troom9troom9"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ENNiwauZZd",
+          "end": 89,
+          "expanded_url": "https://x.com/troom9troom9/status/2124976615461454201/video/1",
+          "media_key": "13_2124976582540382208",
+          "start": 66,
+          "url": "https://t.co/ENNiwauZZd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125406442270368051",
+    "lang": "ar",
+    "media_metadata": [
+      {
+        "media_key": "13_2124976582540382208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47290
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124976615461454201",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @troom9troom9: لما تعاني من كل أعراض الاكتئاب الا فقدان الشهية https://t.co/ENNiwauZZd"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6033,
+        "height": 1080,
+        "media_key": "13_2124976582540382208",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124976582540382208/img/oX43pvCKBHzRc2CC.jpg",
+        "public_metrics": {
+          "view_count": 2175454
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124976582540382208/vid/avc1/1828x1080/8R7rLRyMxdLrShr2.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124976582540382208/vid/avc1/456x270/AVueOglZID4mmjK9.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124976582540382208/vid/avc1/608x360/-ENzthz4PVSwuPo7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124976582540382208/pl/l4CYDrDyC4Avo_RW.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124976582540382208/vid/avc1/1218x720/w3IUSYqHtbKNxa98.mp4"
+          }
+        ],
+        "width": 1828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124976582540382208"
+          ],
+          "media_source_tweet_id": [
+            "2124976615461454201"
+          ]
+        },
+        "author_id": "1791359327501955072",
+        "conversation_id": "2125406442270368051",
+        "created_at": "2026-11-25T01:49:18.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:49:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125406442270368051"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1874171540440326144",
+              "start": 3,
+              "username": "troom9troom9"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ENNiwauZZd",
+              "end": 89,
+              "expanded_url": "https://x.com/troom9troom9/status/2124976615461454201/video/1",
+              "media_key": "13_2124976582540382208",
+              "start": 66,
+              "url": "https://t.co/ENNiwauZZd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125406442270368051",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "13_2124976582540382208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47290
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124976615461454201",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @troom9troom9: لما تعاني من كل أعراض الاكتئاب الا فقدان الشهية https://t.co/ENNiwauZZd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124976582540382208"
+          ]
+        },
+        "author_id": "1874171540440326144",
+        "conversation_id": "2124976615461454201",
+        "created_at": "2026-11-23T21:21:19.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T22:21:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124976615461454201"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ENNiwauZZd",
+              "end": 71,
+              "expanded_url": "https://x.com/troom9troom9/status/2124976615461454201/video/1",
+              "media_key": "13_2124976582540382208",
+              "start": 48,
+              "url": "https://t.co/ENNiwauZZd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124976615461454201",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "13_2124976582540382208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12219,
+          "impression_count": 5103270,
+          "like_count": 379798,
+          "quote_count": 1320,
+          "reply_count": 650,
+          "retweet_count": 47290
+        },
+        "reply_settings": "everyone",
+        "text": "لما تعاني من كل أعراض الاكتئاب الا فقدان الشهية https://t.co/ENNiwauZZd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2125406442270368051",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 408,
+          "following_count": 145,
+          "like_count": 1749,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 1810
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-31T19:11:40.000Z",
+        "description": "اني يمكن اختلف ويا الاستاذ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "onvo.me/troom9troom9",
+                "end": 23,
+                "expanded_url": "https://onvo.me/troom9troom9",
+                "start": 0,
+                "url": "https://t.co/FlpHuxWzGc"
+              }
+            ]
+          }
+        },
+        "id": "1874171540440326144",
+        "is_identity_verified": false,
+        "location": "الباحة",
+        "most_recent_tweet_id": "2125392437707153487",
+        "name": "bs mwah",
+        "pinned_tweet_id": "1874273720199766400",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874171540440326144/1790372285",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1874556980649476096/GYmzgUWh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23797,
+          "following_count": 68,
+          "like_count": 19769,
+          "listed_count": 4,
+          "media_count": 2836,
+          "tweet_count": 34706
+        },
+        "url": "https://t.co/FlpHuxWzGc",
+        "username": "troom9troom9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

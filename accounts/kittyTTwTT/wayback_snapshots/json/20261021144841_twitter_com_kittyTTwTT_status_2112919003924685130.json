@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2112898186675396611",
+    "created_at": "2026-10-21T14:48:41.000Z",
+    "display_text_range": [
+      9,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T15:48:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112919003924685130"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2026161004040818688",
+          "start": 0,
+          "username": "Cheele0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112919003924685130",
+    "in_reply_to_user_id": "2026161004040818688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112898186675396611",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cheele0 当然是要买卫生巾美瞳发膜这种消耗品……昨天淘宝买衣服只比小红书便宜两块我很生气💔"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2112898186675396611",
+        "created_at": "2026-10-21T14:48:41.000Z",
+        "display_text_range": [
+          9,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T15:48:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112919003924685130"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2026161004040818688",
+              "start": 0,
+              "username": "Cheele0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112919003924685130",
+        "in_reply_to_user_id": "2026161004040818688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112898186675396611",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cheele0 当然是要买卫生巾美瞳发膜这种消耗品……昨天淘宝买衣服只比小红书便宜两块我很生气💔"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026161004040818688",
+        "conversation_id": "2112898186675396611",
+        "created_at": "2026-10-21T13:25:58.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T14:25:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112898186675396611"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112898186675396611",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 232,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "妹子们有没有什么双十一 推荐买的东西🥰"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2112919003924685130",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 151,
+          "like_count": 1632,
+          "listed_count": 0,
+          "media_count": 162,
+          "tweet_count": 1720
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T05:03:35.000Z",
+        "description": "小圈｜06｜女b｜碎碎念",
+        "id": "2026161004040818688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112898186675396611",
+        "name": "Chee",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026161004040818688/1790763882",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026161228062855168/9UGL2KLp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 872,
+          "following_count": 51,
+          "like_count": 554,
+          "listed_count": 1,
+          "media_count": 5,
+          "tweet_count": 121
+        },
+        "url": "",
+        "username": "Cheele0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

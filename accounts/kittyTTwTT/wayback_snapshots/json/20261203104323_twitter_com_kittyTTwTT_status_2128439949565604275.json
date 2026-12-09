@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128439938341539840"
+      ]
+    },
+    "author_id": "1791359327501955072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2128439949565604275",
+    "created_at": "2026-12-03T10:43:23.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T11:43:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128439949565604275"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/hq6toEpBEh",
+          "end": 35,
+          "expanded_url": "https://x.com/kittyTTwTT/status/2128439949565604275/photo/1",
+          "media_key": "3_2128439938341539840",
+          "start": 12,
+          "url": "https://t.co/hq6toEpBEh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128439949565604275",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128439938341539840"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "玉子烧玉子烧我们喜欢你 https://t.co/hq6toEpBEh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2128439938341539840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm82NKaEAArbF9.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128439938341539840"
+          ]
+        },
+        "author_id": "1791359327501955072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128439949565604275",
+        "created_at": "2026-12-03T10:43:23.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T11:43:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128439949565604275"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hq6toEpBEh",
+              "end": 35,
+              "expanded_url": "https://x.com/kittyTTwTT/status/2128439949565604275/photo/1",
+              "media_key": "3_2128439938341539840",
+              "start": 12,
+              "url": "https://t.co/hq6toEpBEh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128439949565604275",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128439938341539840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "玉子烧玉子烧我们喜欢你 https://t.co/hq6toEpBEh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2128439949565604275",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125854279818940416/tIsonNpM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 398,
+          "following_count": 145,
+          "like_count": 1723,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 1825
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

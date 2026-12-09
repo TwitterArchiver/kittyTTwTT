@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2110325401356820693",
+    "created_at": "2026-10-14T11:02:38.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T12:02:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110325401356820693"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2074939837464117248",
+          "start": 3,
+          "username": "irinxvy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110325401356820693",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110294708593602989",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @irinxvy: 服侍爸爸的话特别让我满足，给爸爸做饭洗碗，给爸爸盖上毯子，黏在爸爸怀里被揉头搂着腰，抚摸背，想一辈子赖在爸爸怀里呀和爸爸一起生活^^"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2110325401356820693",
+        "created_at": "2026-10-14T11:02:38.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T12:02:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110325401356820693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2074939837464117248",
+              "start": 3,
+              "username": "irinxvy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110325401356820693",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110294708593602989",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @irinxvy: 服侍爸爸的话特别让我满足，给爸爸做饭洗碗，给爸爸盖上毯子，黏在爸爸怀里被揉头搂着腰，抚摸背，想一辈子赖在爸爸怀里呀和爸爸一起生活^^"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074939837464117248",
+        "conversation_id": "2110294708593602989",
+        "created_at": "2026-10-14T09:00:40.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T10:00:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110294708593602989"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110294708593602989",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 945,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "服侍爸爸的话特别让我满足，给爸爸做饭洗碗，给爸爸盖上毯子，黏在爸爸怀里被揉头搂着腰，抚摸背，想一辈子赖在爸爸怀里呀和爸爸一起生活^^"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2110325401356820693",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 360,
+          "following_count": 154,
+          "like_count": 1626,
+          "listed_count": 0,
+          "media_count": 160,
+          "tweet_count": 1685
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-08T19:34:52.000Z",
+        "description": "",
+        "id": "2074939837464117248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110305375333634339",
+        "name": "shotgun",
+        "pinned_tweet_id": "2086138796064772221",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082525653879189504/4RL95FO1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 22,
+          "like_count": 36,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 594
+        },
+        "url": "",
+        "username": "irinxvy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

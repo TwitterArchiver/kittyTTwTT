@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2111748689798766796",
+    "created_at": "2026-10-18T14:34:09.000Z",
+    "display_text_range": [
+      21,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:34:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111828183180017762"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1789403171393355776",
+          "start": 0,
+          "username": "cchuan227"
+        },
+        {
+          "end": 20,
+          "id": "2065061527020089344",
+          "start": 11,
+          "username": "miyato04"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111828183180017762",
+    "in_reply_to_user_id": "1789403171393355776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111764325459513816",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cchuan227 @miyato04 好像很多做培育钻的都会做这款，我在小红书刷到了，这两款确实好美呀，好多人2会叠戴另一款珍珠的特别漂亮"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2111748689798766796",
+        "created_at": "2026-10-18T14:34:09.000Z",
+        "display_text_range": [
+          21,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:34:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111828183180017762"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1789403171393355776",
+              "start": 0,
+              "username": "cchuan227"
+            },
+            {
+              "end": 20,
+              "id": "2065061527020089344",
+              "start": 11,
+              "username": "miyato04"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111828183180017762",
+        "in_reply_to_user_id": "1789403171393355776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111764325459513816",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cchuan227 @miyato04 好像很多做培育钻的都会做这款，我在小红书刷到了，这两款确实好美呀，好多人2会叠戴另一款珍珠的特别漂亮"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1789403171393355776",
+        "conversation_id": "2111748689798766796",
+        "created_at": "2026-10-18T10:20:24.000Z",
+        "display_text_range": [
+          10,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:20:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111764325459513816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2065061527020089344",
+              "start": 0,
+              "username": "miyato04"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111764325459513816",
+        "in_reply_to_user_id": "2065061527020089344",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111763322433577065",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@miyato04 贵但貌美😭\n如果能找到培育钻平替款我也是ok的😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2111828183180017762",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 154,
+          "like_count": 1638,
+          "listed_count": 0,
+          "media_count": 162,
+          "tweet_count": 1707
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-11T21:12:24.000Z",
+        "description": "认真经营和🦦的姐狗恋纯爱情侣日常\n老公→水獭🦦@zhedousha/喜欢碎碎念觉得话多可以设隐藏，什么都发点/私信基本上已读不回感兴趣才会回/偶尔测点塔罗\n感谢喜欢啵啵啵",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "zhedousha"
+              }
+            ]
+          }
+        },
+        "id": "1789403171393355776",
+        "is_identity_verified": false,
+        "location": "🚪888纯绿纯狗粮🈚福利还想进吗包被骗你的想进也没有",
+        "most_recent_tweet_id": "2111816239337373886",
+        "name": "串串！（已被水獭标记版）",
+        "pinned_tweet_id": "2077961118728024304",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1789403171393355776/1779275074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056192262376419328/258azkHF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17168,
+          "following_count": 107,
+          "like_count": 8566,
+          "listed_count": 18,
+          "media_count": 622,
+          "tweet_count": 5000
+        },
+        "url": "",
+        "username": "cchuan227",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T13:21:45.000Z",
+        "description": "完美悲观的乐观主义",
+        "id": "2065061527020089344",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111763322433577065",
+        "name": "Duoduo Mei",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067264142306873344/OLlys6B__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 34,
+          "like_count": 146,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 26
+        },
+        "url": "",
+        "username": "miyato04",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

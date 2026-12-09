@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2112381957451763772",
+    "created_at": "2026-10-20T03:14:39.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T04:14:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112381957451763772"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ccheng42/statu…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/ccheng42/status/2112209376068972674",
+          "start": 10,
+          "url": "https://t.co/2bDABp8meL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112381957451763772",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112209376068972674",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我要买变声器下海了 https://t.co/2bDABp8meL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 433,
+        "media_key": "3_2112209354841579520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVATN56W4AAohgk.jpg",
+        "width": 1242
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2112381957451763772",
+        "created_at": "2026-10-20T03:14:39.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T04:14:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112381957451763772"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ccheng42/statu…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/ccheng42/status/2112209376068972674",
+              "start": 10,
+              "url": "https://t.co/2bDABp8meL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112381957451763772",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112209376068972674",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我要买变声器下海了 https://t.co/2bDABp8meL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112209354841579520"
+          ]
+        },
+        "author_id": "1942861292579987456",
+        "conversation_id": "2112209376068972674",
+        "created_at": "2026-10-19T15:48:52.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T16:48:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112209376068972674"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zdIIwKAJqD",
+              "end": 191,
+              "expanded_url": "https://x.com/CCheng42/status/2112209376068972674/photo/1",
+              "media_key": "3_2112209354841579520",
+              "start": 168,
+              "url": "https://t.co/zdIIwKAJqD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112209376068972674",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112209354841579520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 26391,
+          "like_count": 270,
+          "quote_count": 15,
+          "reply_count": 66,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "妹子们 我发现你们对男喘的收入水平没什么概念\n\n古早男喘靠喘买房买车\n早年太宰榜一1个人给他氪了140w\n老尿门槛378 之前一天过门就有7 8个人 378*8=3024 正常什么工作能日入3k多？\n三更门188 门姐有2百人左右 188*200=37600 \n他起号到火起来 好像也就2个月左右吧？\n男喘月入过万是比较拉的 知豆吗🚬 https://t.co/zdIIwKAJqD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2112381957451763772",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 154,
+          "like_count": 1650,
+          "listed_count": 0,
+          "media_count": 162,
+          "tweet_count": 1711
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T08:20:32.000Z",
+        "description": "匿名📮 https://t.co/TtF4ZCsnn6",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cccheng42/pop",
+                "end": 27,
+                "expanded_url": "https://ngl.link/cccheng42/pop",
+                "start": 4,
+                "url": "https://t.co/TtF4ZCsnn6"
+              }
+            ]
+          }
+        },
+        "id": "1942861292579987456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112241034847527077",
+        "name": "-",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942861292579987456/1752049592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981925025746661377/-uYrHLgO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 686,
+          "following_count": 46,
+          "like_count": 2968,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 1339
+        },
+        "url": "",
+        "username": "CCheng42",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

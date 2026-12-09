@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2125931240280973454",
+    "created_at": "2026-11-26T14:51:55.000Z",
+    "display_text_range": [
+      17,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T15:51:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125965780412248175"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1824764938641887232",
+          "start": 0,
+          "username": "yh9401700442687"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125965780412248175",
+    "in_reply_to_user_id": "1824764938641887232",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125931240280973454",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yh9401700442687 原来喜欢足球是冷知识吗……我记得小时候有段时间学校里突然搞什么足球操啥的新闻也有很多足球进校园相关的，当时大家都说是因为老大喜欢足球重视这个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2125931240280973454",
+        "created_at": "2026-11-26T14:51:55.000Z",
+        "display_text_range": [
+          17,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:51:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125965780412248175"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1824764938641887232",
+              "start": 0,
+              "username": "yh9401700442687"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125965780412248175",
+        "in_reply_to_user_id": "1824764938641887232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125931240280973454",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yh9401700442687 原来喜欢足球是冷知识吗……我记得小时候有段时间学校里突然搞什么足球操啥的新闻也有很多足球进校园相关的，当时大家都说是因为老大喜欢足球重视这个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1824764938641887232",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2125931240280973454",
+        "created_at": "2026-11-26T12:34:40.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:34:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125931240280973454"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/badiucao/statu…",
+              "end": 157,
+              "expanded_url": "https://twitter.com/badiucao/status/1455262294099824654",
+              "start": 134,
+              "url": "https://t.co/d9layQpN88"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125931240280973454",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 14578,
+          "like_count": 66,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "1455262294099824654",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是的，老大写过这玩意，我前段时间才知道。\n\n以防你不知道老大的一些冷知识，他是足球粉丝，进一步说他是阿根廷国家队的粉丝，14年去访问，人送他一件球衣，他老哥脱口而出“转会费多少”。\n\n典中典名言：三个愿望\n中国足球进入世界杯。\n中国举办世界杯。\n中国获得世界杯冠军。 https://t.co/d9layQpN88"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2125965780412248175",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125854279818940416/tIsonNpM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 406,
+          "following_count": 145,
+          "like_count": 1761,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 1817
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-17T11:07:36.000Z",
+        "description": "五帝三皇神圣事，骗了无涯过客",
+        "id": "1824764938641887232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125951914387140950",
+        "name": "渊泉",
+        "pinned_tweet_id": "2026235506481418435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824764938641887232/1770886864",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105493509793009665/sFZ0oOSE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1465,
+          "following_count": 98,
+          "like_count": 3121,
+          "listed_count": 1,
+          "media_count": 708,
+          "tweet_count": 3823
+        },
+        "url": "",
+        "username": "yh9401700442687",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

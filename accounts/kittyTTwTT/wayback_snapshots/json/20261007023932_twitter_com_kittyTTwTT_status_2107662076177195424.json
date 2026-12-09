@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107662069147525120"
+      ]
+    },
+    "author_id": "1791359327501955072",
+    "conversation_id": "2107662076177195424",
+    "created_at": "2026-10-07T02:39:32.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T03:39:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107662076177195424"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/bTPSeMTEz6",
+          "end": 58,
+          "expanded_url": "https://x.com/kittyTTwTT/status/2107662076177195424/photo/1",
+          "media_key": "3_2107662069147525120",
+          "start": 35,
+          "url": "https://t.co/bTPSeMTEz6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107662076177195424",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107662069147525120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "“回去把零食分给舍友，然后早点睡觉”\n留下两件衣服，一件穿着一件抱着 https://t.co/bTPSeMTEz6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1332,
+        "media_key": "3_2107662069147525120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT_rfCoaYAAYFgs.jpg",
+        "width": 975
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107662069147525120"
+          ]
+        },
+        "author_id": "1791359327501955072",
+        "conversation_id": "2107662076177195424",
+        "created_at": "2026-10-07T02:39:32.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T03:39:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107662076177195424"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bTPSeMTEz6",
+              "end": 58,
+              "expanded_url": "https://x.com/kittyTTwTT/status/2107662076177195424/photo/1",
+              "media_key": "3_2107662069147525120",
+              "start": 35,
+              "url": "https://t.co/bTPSeMTEz6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107662076177195424",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107662069147525120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "“回去把零食分给舍友，然后早点睡觉”\n留下两件衣服，一件穿着一件抱着 https://t.co/bTPSeMTEz6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "^🐽^\n想在你身边 不管有没有明天\n🍀",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2107662076177195424",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1782621920",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 364,
+          "following_count": 153,
+          "like_count": 1585,
+          "listed_count": 0,
+          "media_count": 156,
+          "tweet_count": 1628
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

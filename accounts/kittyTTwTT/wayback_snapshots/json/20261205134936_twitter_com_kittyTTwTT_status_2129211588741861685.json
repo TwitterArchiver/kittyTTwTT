@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128338949512773632"
+      ],
+      "media_source_tweet_id": [
+        "2128338998552846830"
+      ]
+    },
+    "author_id": "1791359327501955072",
+    "conversation_id": "2129211588741861685",
+    "created_at": "2026-12-05T13:49:36.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T14:49:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129211588741861685"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1922004293961580544",
+          "start": 3,
+          "username": "juhoon__diaryzz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IHgxWbjQB7",
+          "end": 121,
+          "expanded_url": "https://x.com/tentasiyo/status/2128338998552846830/video/1?a=gVqRXEq7aHET2xNW2Tc&s=46",
+          "media_key": "13_2128338949512773632",
+          "start": 98,
+          "url": "https://t.co/IHgxWbjQB7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129211588741861685",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2128338949512773632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2398
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128986683081474374",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @juhoon__diaryzz: o tipo de coisa q acontece comigo quando estou tendo um dia minimamente bom  https://t.co/IHgxWbjQB7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8682,
+        "height": 1280,
+        "media_key": "13_2128338949512773632",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128338949512773632/img/sOQ_0qc2v9Z29zcp.jpg",
+        "public_metrics": {
+          "view_count": 1424128
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128338949512773632/vid/avc1/320x568/xCzMfWFznBDz5oaK.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128338949512773632/vid/avc1/480x852/FfqEWetetjt30IF_.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128338949512773632/vid/avc1/720x1280/ZkMSxmCQgeJsWPRZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128338949512773632/pl/1bma7jyM7E1GxVhe.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128338949512773632"
+          ],
+          "media_source_tweet_id": [
+            "2128338998552846830"
+          ]
+        },
+        "author_id": "1791359327501955072",
+        "conversation_id": "2129211588741861685",
+        "created_at": "2026-12-05T13:49:36.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T14:49:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129211588741861685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1922004293961580544",
+              "start": 3,
+              "username": "juhoon__diaryzz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IHgxWbjQB7",
+              "end": 121,
+              "expanded_url": "https://x.com/tentasiyo/status/2128338998552846830/video/1?a=gVqRXEq7aHET2xNW2Tc&s=46",
+              "media_key": "13_2128338949512773632",
+              "start": 98,
+              "url": "https://t.co/IHgxWbjQB7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129211588741861685",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2128338949512773632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2398
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128986683081474374",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @juhoon__diaryzz: o tipo de coisa q acontece comigo quando estou tendo um dia minimamente bom  https://t.co/IHgxWbjQB7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128338949512773632"
+          ],
+          "media_source_tweet_id": [
+            "2128338998552846830"
+          ]
+        },
+        "author_id": "1922004293961580544",
+        "conversation_id": "2128986683081474374",
+        "created_at": "2026-12-04T22:55:54.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T23:55:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128986683081474374"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IHgxWbjQB7",
+              "end": 100,
+              "expanded_url": "https://x.com/tentasiyo/status/2128338998552846830/video/1?a=gVqRXEq7aHET2xNW2Tc&s=46",
+              "media_key": "13_2128338949512773632",
+              "start": 77,
+              "url": "https://t.co/IHgxWbjQB7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128986683081474374",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2128338949512773632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1293,
+          "impression_count": 434192,
+          "like_count": 11941,
+          "quote_count": 165,
+          "reply_count": 65,
+          "retweet_count": 2398
+        },
+        "reply_settings": "everyone",
+        "text": "o tipo de coisa q acontece comigo quando estou tendo um dia minimamente bom  https://t.co/IHgxWbjQB7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128338949512773632"
+          ]
+        },
+        "author_id": "1213102045676199937",
+        "conversation_id": "2128338998552846830",
+        "created_at": "2026-12-03T04:02:14.000Z",
+        "display_text_range": [
+          0,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:02:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128338998552846830"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/N33GM545ms",
+              "end": 190,
+              "expanded_url": "https://x.com/tentasiyo/status/2128338998552846830/video/1",
+              "media_key": "13_2128338949512773632",
+              "start": 167,
+              "url": "https://t.co/N33GM545ms"
+            },
+            {
+              "display_url": "x.com/theLMAOcoin/st…",
+              "end": 214,
+              "expanded_url": "https://twitter.com/theLMAOcoin/status/2109229755103080702",
+              "start": 191,
+              "url": "https://t.co/Bcr06c3GUj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128338998552846830",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2128338949512773632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2883,
+          "impression_count": 4324570,
+          "like_count": 10044,
+          "quote_count": 252,
+          "reply_count": 322,
+          "retweet_count": 1210
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109229755103080702",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "animals jumped into the bathroom 😂\nman was sitting on the toilet then  animals came through the window and jumped on him So funny!\nWhat should I do in this situation? https://t.co/N33GM545ms https://t.co/Bcr06c3GUj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n人被流星击中的几率是百亿分之一，与你相遇是比这更大的奇迹",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2129211588741861685",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125854279818940416/tIsonNpM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 145,
+          "like_count": 1734,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 1834
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-12T19:02:05.000Z",
+        "description": "“ so, now, I want the whole world to know my name”\nwhat you want- #cortis",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 73,
+                "start": 66,
+                "tag": "cortis"
+              }
+            ]
+          }
+        },
+        "id": "1922004293961580544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129074616299647395",
+        "name": "₊˚⊹vitória🪽",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1922004293961580544/1787687750",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128890451365179392/tnBryG19_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 331,
+          "like_count": 1508,
+          "listed_count": 3,
+          "media_count": 108,
+          "tweet_count": 500
+        },
+        "url": "",
+        "username": "juhoon__diaryzz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

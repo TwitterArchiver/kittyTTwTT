@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2109573388960432261",
+    "created_at": "2026-10-12T09:14:24.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T10:14:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109573388960432261"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2109573388960432261",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "好想我爸爸，每天都在想，之前觉得怎么会有人这样叫呢，很母语羞耻，但是遇见爸爸之后发现是一件很自然而然的事。有他在就感觉发生什么都不用担心，想做什么都可以，想亲亲抬头就亲到，不想走路就要抱要背，给我涂沐浴露让我帮他刮胡子，用硬硬的胡茬蹭我的脸。叫🪴爸爸是幸运又幸福的事"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2109573388960432261",
+        "created_at": "2026-10-12T09:14:24.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T10:14:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109573388960432261"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109573388960432261",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好想我爸爸，每天都在想，之前觉得怎么会有人这样叫呢，很母语羞耻，但是遇见爸爸之后发现是一件很自然而然的事。有他在就感觉发生什么都不用担心，想做什么都可以，想亲亲抬头就亲到，不想走路就要抱要背，给我涂沐浴露让我帮他刮胡子，用硬硬的胡茬蹭我的脸。叫🪴爸爸是幸运又幸福的事"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2109573388960432261",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 362,
+          "following_count": 155,
+          "like_count": 1602,
+          "listed_count": 0,
+          "media_count": 159,
+          "tweet_count": 1662
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

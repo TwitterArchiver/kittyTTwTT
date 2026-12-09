@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2120778767572623689",
+    "created_at": "2026-11-12T07:22:56.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T08:22:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120779360269721962"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "758269989103153152",
+          "start": 0,
+          "username": "sndhjszmdh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120779360269721962",
+    "in_reply_to_user_id": "758269989103153152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120778767572623689",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sndhjszmdh 这段文字怎么会这么好笑"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2120778767572623689",
+        "created_at": "2026-11-12T07:22:56.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:22:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120779360269721962"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "758269989103153152",
+              "start": 0,
+              "username": "sndhjszmdh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120779360269721962",
+        "in_reply_to_user_id": "758269989103153152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120778767572623689",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sndhjszmdh 这段文字怎么会这么好笑"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "758269989103153152",
+        "conversation_id": "2120778767572623689",
+        "created_at": "2026-11-12T07:20:35.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:20:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120778767572623689"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120778767572623689",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没见过比我发小钱袋子更松的人，大学室友找他借5k说把女朋友肚子搞大了要去堕胎，他说5k够吗，给人转了8k说你再给她买点营养品吧。\n然后对方下个学期再也没在学校出现过，我说我看不是要去堕胎，是把自己肚子吃大了吧。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2120779360269721962",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 412,
+          "following_count": 149,
+          "like_count": 1729,
+          "listed_count": 0,
+          "media_count": 172,
+          "tweet_count": 1783
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-27T11:57:08.000Z",
+        "description": "别管了 先睡一觉吧\n一个普通人的日记本，风吹哪页读哪页。\n⬇️欢迎提问、留言或者和我聊天\nhttps://t.co/o0FTaJoqB3",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sndhszmdh/bit",
+                "end": 68,
+                "expanded_url": "https://ngl.link/sndhszmdh/bit",
+                "start": 45,
+                "url": "https://t.co/o0FTaJoqB3"
+              }
+            ]
+          }
+        },
+        "id": "758269989103153152",
+        "is_identity_verified": false,
+        "location": "England, United Kingdom",
+        "most_recent_tweet_id": "2120778767572623689",
+        "name": "sndhszmdh",
+        "pinned_tweet_id": "2042190674595135613",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/758269989103153152/1472692725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041207373709357056/SF8aI5_9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1529,
+          "following_count": 146,
+          "like_count": 9643,
+          "listed_count": 5,
+          "media_count": 569,
+          "tweet_count": 4586
+        },
+        "url": "",
+        "username": "sndhjszmdh",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

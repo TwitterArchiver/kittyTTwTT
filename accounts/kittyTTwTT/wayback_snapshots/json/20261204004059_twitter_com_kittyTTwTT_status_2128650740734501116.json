@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2128650740734501116",
+    "created_at": "2026-12-04T00:40:59.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T01:40:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128650740734501116"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1098715474576191489",
+          "start": 3,
+          "username": "_aruallaura"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128650740734501116",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8239
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128286219666702828",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_aruallaura: O estudante universitário nasce bom, o fim de semestre o corrompe"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2128650740734501116",
+        "created_at": "2026-12-04T00:40:59.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T01:40:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128650740734501116"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1098715474576191489",
+              "start": 3,
+              "username": "_aruallaura"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128650740734501116",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8239
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128286219666702828",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_aruallaura: O estudante universitário nasce bom, o fim de semestre o corrompe"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1098715474576191489",
+        "conversation_id": "2128286219666702828",
+        "created_at": "2026-12-03T00:32:31.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T01:32:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128286219666702828"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128286219666702828",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 378,
+          "impression_count": 243575,
+          "like_count": 29072,
+          "quote_count": 197,
+          "reply_count": 35,
+          "retweet_count": 8239
+        },
+        "reply_settings": "everyone",
+        "text": "O estudante universitário nasce bom, o fim de semestre o corrompe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n人被流星击中的几率是百亿分之一，与你相遇是比这更大的奇迹",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2128650740734501116",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125854279818940416/tIsonNpM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 398,
+          "following_count": 145,
+          "like_count": 1726,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 1828
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-21T22:45:57.000Z",
+        "description": "nois é parabólico memo fi ☆ fcfrp usp",
+        "id": "1098715474576191489",
+        "is_identity_verified": false,
+        "location": "bar da lora ",
+        "most_recent_tweet_id": "2128604059926184067",
+        "name": "cu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1098715474576191489/1772229065",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128366821988347904/gqkoL6xU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 223,
+          "following_count": 318,
+          "like_count": 124618,
+          "listed_count": 3,
+          "media_count": 2511,
+          "tweet_count": 26431
+        },
+        "url": "",
+        "username": "_aruallaura",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

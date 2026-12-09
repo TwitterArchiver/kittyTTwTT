@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111826153086570496",
+        "3_2111826153044676608"
+      ]
+    },
+    "author_id": "1791359327501955072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2111826165795332311",
+    "created_at": "2026-10-18T14:26:08.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:26:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111826165795332311"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/CBgl3GWG9K",
+          "end": 44,
+          "expanded_url": "https://x.com/kittyTTwTT/status/2111826165795332311/photo/1",
+          "media_key": "3_2111826153086570496",
+          "start": 21,
+          "url": "https://t.co/CBgl3GWG9K"
+        },
+        {
+          "display_url": "pic.x.com/CBgl3GWG9K",
+          "end": 44,
+          "expanded_url": "https://x.com/kittyTTwTT/status/2111826165795332311/photo/1",
+          "media_key": "3_2111826153044676608",
+          "start": 21,
+          "url": "https://t.co/CBgl3GWG9K"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111826165795332311",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111826153086570496"
+      },
+      {
+        "media_key": "3_2111826153044676608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "神的孩子在画画，爹和猫，我爹是魔法师懂吧 https://t.co/CBgl3GWG9K"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1068,
+        "media_key": "3_2111826153086570496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU62soIa0AAVK2m.jpg",
+        "width": 1068
+      },
+      {
+        "height": 1436,
+        "media_key": "3_2111826153044676608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU62sn-bkAAytPa.jpg",
+        "width": 988
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111826153086570496",
+            "3_2111826153044676608"
+          ]
+        },
+        "author_id": "1791359327501955072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111826165795332311",
+        "created_at": "2026-10-18T14:26:08.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111826165795332311"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CBgl3GWG9K",
+              "end": 44,
+              "expanded_url": "https://x.com/kittyTTwTT/status/2111826165795332311/photo/1",
+              "media_key": "3_2111826153086570496",
+              "start": 21,
+              "url": "https://t.co/CBgl3GWG9K"
+            },
+            {
+              "display_url": "pic.x.com/CBgl3GWG9K",
+              "end": 44,
+              "expanded_url": "https://x.com/kittyTTwTT/status/2111826165795332311/photo/1",
+              "media_key": "3_2111826153044676608",
+              "start": 21,
+              "url": "https://t.co/CBgl3GWG9K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111826165795332311",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111826153086570496"
+          },
+          {
+            "media_key": "3_2111826153044676608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "神的孩子在画画，爹和猫，我爹是魔法师懂吧 https://t.co/CBgl3GWG9K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2111826165795332311",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 154,
+          "like_count": 1637,
+          "listed_count": 0,
+          "media_count": 162,
+          "tweet_count": 1706
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

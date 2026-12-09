@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2125237823045537836",
+    "created_at": "2026-11-24T14:55:52.000Z",
+    "display_text_range": [
+      15,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:55:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125242000182321634"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1942995969043501056",
+          "start": 0,
+          "username": "Mewmoss_ocean"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125242000182321634",
+    "in_reply_to_user_id": "1942995969043501056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125237823045537836",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mewmoss_ocean 空气太干了吧，我现在每天晚上得开加湿器才能睡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2125237823045537836",
+        "created_at": "2026-11-24T14:55:52.000Z",
+        "display_text_range": [
+          15,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:55:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125242000182321634"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1942995969043501056",
+              "start": 0,
+              "username": "Mewmoss_ocean"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125242000182321634",
+        "in_reply_to_user_id": "1942995969043501056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125237823045537836",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mewmoss_ocean 空气太干了吧，我现在每天晚上得开加湿器才能睡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942995969043501056",
+        "conversation_id": "2125237823045537836",
+        "created_at": "2026-11-24T14:39:16.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:39:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125237823045537836"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125237823045537836",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 126,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "奇怪。。。嗓子一直好痒痒。。。应该不发炎了才对啊，而且我现在一天喝1.5L的水，不应该啊。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2125242000182321634",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 408,
+          "following_count": 146,
+          "like_count": 1752,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 1807
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T17:15:29.000Z",
+        "description": "此账号由一只奶牛猫经营꜀(^. .^꜀  )꜆੭",
+        "id": "1942995969043501056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125237823045537836",
+        "name": "咪似蓝色的海",
+        "pinned_tweet_id": "2047341329148256551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942995969043501056/1792324471",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111788008202809344/Uhz7Zv_9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9384,
+          "following_count": 188,
+          "like_count": 27880,
+          "listed_count": 30,
+          "media_count": 26,
+          "tweet_count": 2726
+        },
+        "url": "",
+        "username": "Mewmoss_ocean",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

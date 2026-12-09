@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112601017682743296"
+      ],
+      "media_source_tweet_id": [
+        "2112601030567571681"
+      ]
+    },
+    "author_id": "1791359327501955072",
+    "conversation_id": "2112723810860564741",
+    "created_at": "2026-10-21T01:53:03.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T02:53:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112723810860564741"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1650571308193705984",
+          "start": 3,
+          "username": "imadoringyou"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/O4ebRzbGow",
+          "end": 41,
+          "expanded_url": "https://x.com/imadoringyou/status/2112601030567571681/photo/1",
+          "media_key": "3_2112601017682743296",
+          "start": 18,
+          "url": "https://t.co/O4ebRzbGow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112723810860564741",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2112601017682743296"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 220
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112601030567571681",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @imadoringyou: https://t.co/O4ebRzbGow"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1068,
+        "media_key": "3_2112601017682743296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVF3brsb0AAHVvO.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112601017682743296"
+          ],
+          "media_source_tweet_id": [
+            "2112601030567571681"
+          ]
+        },
+        "author_id": "1791359327501955072",
+        "conversation_id": "2112723810860564741",
+        "created_at": "2026-10-21T01:53:03.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T02:53:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112723810860564741"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1650571308193705984",
+              "start": 3,
+              "username": "imadoringyou"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/O4ebRzbGow",
+              "end": 41,
+              "expanded_url": "https://x.com/imadoringyou/status/2112601030567571681/photo/1",
+              "media_key": "3_2112601017682743296",
+              "start": 18,
+              "url": "https://t.co/O4ebRzbGow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112723810860564741",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112601017682743296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 220
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112601030567571681",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @imadoringyou: https://t.co/O4ebRzbGow"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112601017682743296"
+          ]
+        },
+        "author_id": "1650571308193705984",
+        "conversation_id": "2112601030567571681",
+        "created_at": "2026-10-20T17:45:10.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T18:45:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112601030567571681"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/O4ebRzbGow",
+              "end": 23,
+              "expanded_url": "https://x.com/imadoringyou/status/2112601030567571681/photo/1",
+              "media_key": "3_2112601017682743296",
+              "start": 0,
+              "url": "https://t.co/O4ebRzbGow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112601030567571681",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112601017682743296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 335,
+          "impression_count": 78247,
+          "like_count": 4977,
+          "quote_count": 14,
+          "reply_count": 8,
+          "retweet_count": 220
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/O4ebRzbGow"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n这里有全世界最好的爸比和一只乖猫",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2112723810860564741",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 154,
+          "like_count": 1656,
+          "listed_count": 0,
+          "media_count": 162,
+          "tweet_count": 1718
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-24T18:44:29.000Z",
+        "description": "Just reminding you how amazing you are daily💖 Follow for more✨",
+        "id": "1650571308193705984",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2112642512288436662",
+        "name": "Adoring You Daily ♡︎",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650571308193705984/1701980991",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1650584117858189313/q6tO-c5w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 81070,
+          "following_count": 16,
+          "like_count": 845,
+          "listed_count": 143,
+          "media_count": 2960,
+          "tweet_count": 3006
+        },
+        "url": "",
+        "username": "imadoringyou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

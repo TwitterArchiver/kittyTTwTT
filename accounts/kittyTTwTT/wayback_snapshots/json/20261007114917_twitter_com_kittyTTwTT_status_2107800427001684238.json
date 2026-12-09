@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2107800427001684238",
+    "created_at": "2026-10-07T11:49:17.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T12:49:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107800427001684238"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chessmen2016/s…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/chessmen2016/status/2107620924703084990",
+          "start": 10,
+          "url": "https://t.co/kzBRMvFMjQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107800427001684238",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107620924703084990",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不哭不闹的在学习呢 https://t.co/kzBRMvFMjQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1138,
+        "media_key": "3_2107620919028207616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT_GDyfb0AA3C9F.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2107800427001684238",
+        "created_at": "2026-10-07T11:49:17.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T12:49:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107800427001684238"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chessmen2016/s…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/chessmen2016/status/2107620924703084990",
+              "start": 10,
+              "url": "https://t.co/kzBRMvFMjQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107800427001684238",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107620924703084990",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不哭不闹的在学习呢 https://t.co/kzBRMvFMjQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107620919028207616"
+          ]
+        },
+        "author_id": "1700282049855455232",
+        "conversation_id": "2107620924703084990",
+        "created_at": "2026-10-06T23:56:00.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T00:56:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107620924703084990"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ba75MppLnU",
+              "end": 40,
+              "expanded_url": "https://x.com/chessmen2016/status/2107620924703084990/photo/1",
+              "media_key": "3_2107620919028207616",
+              "start": 17,
+              "url": "https://t.co/Ba75MppLnU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107620924703084990",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2107620919028207616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 268,
+          "impression_count": 106061,
+          "like_count": 7849,
+          "quote_count": 90,
+          "reply_count": 0,
+          "retweet_count": 1054
+        },
+        "reply_settings": "other",
+        "text": "아기가 울지도 않고 일하네요🥺 https://t.co/Ba75MppLnU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "^🐽^\n想在你身边 不管有没有明天\n🍀",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2107800427001684238",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1782621920",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056037076517433345/bFyPOOza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 366,
+          "following_count": 153,
+          "like_count": 1585,
+          "listed_count": 0,
+          "media_count": 156,
+          "tweet_count": 1629
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-08T22:57:02.000Z",
+        "description": "만두🥟비팔알림❌",
+        "id": "1700282049855455232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107785121835454777",
+        "name": "체스맨 🍍🪐🧃",
+        "pinned_tweet_id": "1962325809684943290",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700282049855455232/1760270788",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1908075247611658240/cvsuxPa-_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 746,
+          "following_count": 108,
+          "like_count": 688,
+          "listed_count": 2,
+          "media_count": 5243,
+          "tweet_count": 36643
+        },
+        "url": "",
+        "username": "chessmen2016",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
