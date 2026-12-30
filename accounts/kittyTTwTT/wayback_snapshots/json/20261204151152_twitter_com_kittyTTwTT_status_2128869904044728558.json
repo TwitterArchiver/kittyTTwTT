@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2128869904044728558",
+    "created_at": "2026-12-04T15:11:52.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T16:11:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128869904044728558"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/snoopyuu8/stat…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/snoopyuu8/status/2128855867743232228",
+          "start": 3,
+          "url": "https://t.co/t6ick7yCjs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128869904044728558",
+    "lang": "qst",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128855867743232228",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "us https://t.co/t6ick7yCjs"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10472,
+        "height": 720,
+        "media_key": "13_2128855848248127489",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128855848248127489/img/K6JJmNQOiq4FLABR.jpg",
+        "public_metrics": {
+          "view_count": 192
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128855848248127489/vid/avc1/320x320/PsmdDWZw5jTT3m_o.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128855848248127489/vid/avc1/540x540/3FdVBBky8AM6h2jV.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128855848248127489/vid/avc1/720x720/WFU5gZXkZ3JjNj1e.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128855848248127489/pl/P0oMLwQF-SkINtCf.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2128869904044728558",
+        "created_at": "2026-12-04T15:11:52.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T16:11:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128869904044728558"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/snoopyuu8/stat…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/snoopyuu8/status/2128855867743232228",
+              "start": 3,
+              "url": "https://t.co/t6ick7yCjs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128869904044728558",
+        "lang": "qst",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128855867743232228",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "us https://t.co/t6ick7yCjs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128855848248127489"
+          ]
+        },
+        "author_id": "2105708722773204992",
+        "conversation_id": "2128855867743232228",
+        "created_at": "2026-12-04T14:16:05.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T15:16:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128855867743232228"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7PNMrbj76p",
+              "end": 23,
+              "expanded_url": "https://x.com/snoopyUU8/status/2128855867743232228/video/1",
+              "media_key": "13_2128855848248127489",
+              "start": 0,
+              "url": "https://t.co/7PNMrbj76p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128855867743232228",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2128855848248127489"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 762,
+          "like_count": 52,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/7PNMrbj76p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n人被流星击中的几率是百亿分之一，与你相遇是比这更大的奇迹",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2128869904044728558",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125854279818940416/tIsonNpM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 145,
+          "like_count": 1733,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 1829
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T17:27:08.000Z",
+        "description": "Snoopy Fan Account 🐾 🎥",
+        "id": "2105708722773204992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128855867743232228",
+        "name": "🐾 Sɴᴏᴏᴘʏ 🐾",
+        "pinned_tweet_id": "2123472082042237342",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105708722773204992/1793993439",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127155292173451264/PaCD8d3g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9326,
+          "following_count": 578,
+          "like_count": 1391,
+          "listed_count": 11,
+          "media_count": 631,
+          "tweet_count": 665
+        },
+        "url": "",
+        "username": "snoopyUU8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

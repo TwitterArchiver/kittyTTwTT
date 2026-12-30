@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2130015907561046432",
+    "created_at": "2026-12-08T05:39:32.000Z",
+    "display_text_range": [
+      14,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T06:39:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130175423669829688"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1227281810788274176",
+          "start": 0,
+          "username": "christorcher"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130175423669829688",
+    "in_reply_to_user_id": "1227281810788274176",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130015907561046432",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@christorcher 宿舍环境不好真的很影响人……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2130015907561046432",
+        "created_at": "2026-12-08T05:39:32.000Z",
+        "display_text_range": [
+          14,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T06:39:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130175423669829688"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1227281810788274176",
+              "start": 0,
+              "username": "christorcher"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130175423669829688",
+        "in_reply_to_user_id": "1227281810788274176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130015907561046432",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@christorcher 宿舍环境不好真的很影响人……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1227281810788274176",
+        "conversation_id": "2130015907561046432",
+        "created_at": "2026-12-07T19:05:40.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T20:05:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130015907561046432"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130015907561046432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 957,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好想读研但是听说目标校宿舍很破又很崩溃。。。我感觉自己是对居住环境要求很高的一个人。。。北京租房又特别的贵。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n人被流星击中的几率是百亿分之一，与你相遇是比这更大的奇迹",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2130175423669829688",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125854279818940416/tIsonNpM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 144,
+          "like_count": 1733,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 1848
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-11T17:22:48.000Z",
+        "description": "FUB&DM FREE!/低浮上 SNS依存 bi\n\n简繁中/Eng/日本語 OK!\n\nボカロ(vocaloid)/LoveLive!/少女歌劇\n\n太鼓の達人/VRChat/R6SX\n\nlinguistics/literature\n\nずっと真夜中でいいのに/king gnu\n\na poor self-seeker",
+        "id": "1227281810788274176",
+        "is_identity_verified": false,
+        "location": "バーチャル地球",
+        "most_recent_tweet_id": "2130165164691583271",
+        "name": "Christorcher（可以叫我车车）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1227281810788274176/1674239689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1953319252834107392/QZVw66MR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 254,
+          "like_count": 19040,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 3828
+        },
+        "url": "",
+        "username": "christorcher",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

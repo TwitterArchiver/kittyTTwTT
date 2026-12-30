@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2133598427166494721"
+      ],
+      "media_source_tweet_id": [
+        "2133598452231643176"
+      ]
+    },
+    "author_id": "1791359327501955072",
+    "conversation_id": "2133878282898866584",
+    "created_at": "2026-12-18T10:53:22.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T11:53:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133878282898866584"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1335261868223590401",
+          "start": 3,
+          "username": "yerayherr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xqJT8wTf56",
+          "end": 113,
+          "expanded_url": "https://x.com/yerayherr/status/2133598452231643176/video/1",
+          "media_key": "13_2133598427166494721",
+          "start": 90,
+          "url": "https://t.co/xqJT8wTf56"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133878282898866584",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2133598427166494721"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10617
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133598452231643176",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yerayherr: me siento así cuando todas las emociones que reprimí comienzan a afectarme https://t.co/xqJT8wTf56"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18833,
+        "height": 720,
+        "media_key": "13_2133598427166494721",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133598427166494721/img/VHon-mkAbAHpm7kP.jpg",
+        "public_metrics": {
+          "view_count": 127674
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133598427166494721/vid/avc1/320x320/h9_wWinl0ShxdITI.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133598427166494721/vid/avc1/540x540/fbNfbJT91P4CvBEo.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133598427166494721/vid/avc1/720x720/q7TtWXCHioGnhfRb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133598427166494721/pl/v68ngo8062Hv0xx6.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133598427166494721"
+          ],
+          "media_source_tweet_id": [
+            "2133598452231643176"
+          ]
+        },
+        "author_id": "1791359327501955072",
+        "conversation_id": "2133878282898866584",
+        "created_at": "2026-12-18T10:53:22.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T11:53:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133878282898866584"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1335261868223590401",
+              "start": 3,
+              "username": "yerayherr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xqJT8wTf56",
+              "end": 113,
+              "expanded_url": "https://x.com/yerayherr/status/2133598452231643176/video/1",
+              "media_key": "13_2133598427166494721",
+              "start": 90,
+              "url": "https://t.co/xqJT8wTf56"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133878282898866584",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2133598427166494721"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10617
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133598452231643176",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yerayherr: me siento así cuando todas las emociones que reprimí comienzan a afectarme https://t.co/xqJT8wTf56"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133598427166494721"
+          ]
+        },
+        "author_id": "1335261868223590401",
+        "conversation_id": "2133598452231643176",
+        "created_at": "2026-12-17T16:21:26.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T17:21:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133598452231643176"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xqJT8wTf56",
+              "end": 98,
+              "expanded_url": "https://x.com/yerayherr/status/2133598452231643176/video/1",
+              "media_key": "13_2133598427166494721",
+              "start": 75,
+              "url": "https://t.co/xqJT8wTf56"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133598452231643176",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2133598427166494721"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1721,
+          "impression_count": 361515,
+          "like_count": 33499,
+          "quote_count": 306,
+          "reply_count": 41,
+          "retweet_count": 10617
+        },
+        "reply_settings": "everyone",
+        "text": "me siento así cuando todas las emociones que reprimí comienzan a afectarme https://t.co/xqJT8wTf56"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n人被流星击中的几率是百亿分之一，与你相遇是比这更大的奇迹",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2133878282898866584",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125854279818940416/tIsonNpM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 392,
+          "following_count": 142,
+          "like_count": 1756,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 1897
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-05T16:37:01.000Z",
+        "description": "tuiteó todo | meta 20k | promo y colab dm",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/yerayherrr",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/yerayherrr",
+                "start": 0,
+                "url": "https://t.co/4Si3RJ8Dy2"
+              }
+            ]
+          }
+        },
+        "id": "1335261868223590401",
+        "is_identity_verified": false,
+        "location": "🇮🇨",
+        "most_recent_tweet_id": "2133724331876204578",
+        "name": "ًyeray•♡",
+        "pinned_tweet_id": "1574028456584790020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1335261868223590401/1707514076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1756067110114009088/t6G_H_hk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14793,
+          "following_count": 143,
+          "like_count": 131875,
+          "listed_count": 50,
+          "media_count": 1644,
+          "tweet_count": 39209
+        },
+        "url": "https://t.co/4Si3RJ8Dy2",
+        "username": "yerayherr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

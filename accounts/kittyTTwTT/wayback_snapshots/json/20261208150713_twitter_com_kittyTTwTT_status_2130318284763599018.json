@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791359327501955072",
+    "conversation_id": "2130318284763599018",
+    "created_at": "2026-12-08T15:07:13.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T16:07:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130318284763599018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1159469302359166976",
+          "start": 3,
+          "username": "sochoo8i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130318284763599018",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 568
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130043223171047595",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sochoo8i: fuck les études supérieures, fuck les oraux et fuck les travaux de groupe"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791359327501955072",
+        "conversation_id": "2130318284763599018",
+        "created_at": "2026-12-08T15:07:13.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T16:07:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130318284763599018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1159469302359166976",
+              "start": 3,
+              "username": "sochoo8i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130318284763599018",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 568
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130043223171047595",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sochoo8i: fuck les études supérieures, fuck les oraux et fuck les travaux de groupe"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1159469302359166976",
+        "conversation_id": "2130043223171047595",
+        "created_at": "2026-12-07T20:54:13.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T21:54:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130043223171047595"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130043223171047595",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 55202,
+          "like_count": 3801,
+          "quote_count": 35,
+          "reply_count": 11,
+          "retweet_count": 568
+        },
+        "reply_settings": "everyone",
+        "text": "fuck les études supérieures, fuck les oraux et fuck les travaux de groupe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T06:45:40.000Z",
+        "description": "only🪴\n人被流星击中的几率是百亿分之一，与你相遇是比这更大的奇迹",
+        "id": "1791359327501955072",
+        "is_identity_verified": false,
+        "location": "by daddy's side",
+        "most_recent_tweet_id": "2130318284763599018",
+        "name": "手心忽然长出纠缠的曲线",
+        "pinned_tweet_id": "2039005372602876356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791359327501955072/1791508996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125854279818940416/tIsonNpM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 144,
+          "like_count": 1732,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 1851
+        },
+        "url": "",
+        "username": "kittyTTwTT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-08T14:19:58.000Z",
+        "description": "@laochance8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "laochance8"
+              }
+            ]
+          }
+        },
+        "id": "1159469302359166976",
+        "is_identity_verified": false,
+        "location": "be",
+        "most_recent_tweet_id": "2130312482090529144",
+        "name": "🍦",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1159469302359166976/1795811377",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127165553575968768/NPoODBoM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12506,
+          "following_count": 5699,
+          "like_count": 284306,
+          "listed_count": 3,
+          "media_count": 4892,
+          "tweet_count": 84429
+        },
+        "url": "",
+        "username": "sochoo8i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
